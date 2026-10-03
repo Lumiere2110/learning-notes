@@ -1,0 +1,10 @@
+# OS / エディタ
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# 秘密情報（念のため）
+*.env
+.env*
+secrets*
