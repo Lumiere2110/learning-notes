@@ -2,7 +2,7 @@
 
 実例：
 - **Mod 管理アプリ**（`MinecraftServer\mod-organizer`）… Mod をカテゴリ・バージョン別に管理。GitHub にデータを同期できる
-- **TOEIC トレーナー**（`MinecraftServer\toeic-trainer.html`）… HTML 1ファイルだけのアプリ
+- **TOEIC トレーナー**（`Desktop\Claudeで作ったもの\toeic-trainer.html`）… HTML 1ファイルだけのアプリ
 
 小さな完成品サンプル → [`examples/app/todo`](../examples/app/todo)
 

@@ -1,6 +1,6 @@
 # 09. Mod の作り方（Forge）
 
-実例：`C:\Users\yu042\Desktop\MinecraftModDev`（Forge MDK ベースの `examplemod`：食べられるアイテム＋ブロック＋クリエイティブタブ）
+実例：`C:\Users\yu042\Desktop\Claudeで作ったもの\MinecraftModDev`（Forge MDK ベースの `examplemod`：食べられるアイテム＋ブロック＋クリエイティブタブ）
 
 ## プラグインとの違い
 
